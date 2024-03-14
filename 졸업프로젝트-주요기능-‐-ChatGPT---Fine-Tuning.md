@@ -30,7 +30,7 @@ Your response should be prompt and accurate while following these guidelines. Yo
 <details>
 <summary>ask Chat GPT</summary>
 
-```
+```python
 # openai.api_key = "open-AI secret Key"
 openai.api_key_path = "path url"
 # os.environ[
